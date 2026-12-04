@@ -10,7 +10,7 @@ int compare_ints(const void *a, const void *b) {
     if (arg1 > arg2) return 1;
     return 0;
 }
-
+//комментарий
 int main(void) {
     int arr[] = {42, 7, 19, 3, 25};
     size_t n = sizeof(arr) / sizeof(arr[0]);
