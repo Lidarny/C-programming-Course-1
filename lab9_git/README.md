@@ -11,7 +11,8 @@ Author: Lidarny <anisimovmaxim031@gmail.com>
 Date:   Thu Dec 3 11:05:26 2026 +0700
 
     Update task8.py
-    
+...
+
 2. После создания sort.c, git status выглядит так:
 
 Текущая ветка: main
@@ -90,3 +91,47 @@ Author: Lidarny <anisimovmaxim031@gmail.com>
 Date:   Fri Dec 4 10:19:52 2026 +0700
 
     Создал файл sort.c
+...
+
+
+Ветки
+
+1. Вывод git status в ветке main:
+
+Текущая ветка: main
+Эта ветка соответствует «origin/main».
+
+нечего коммитить, нет изменений в рабочем каталоге
+
+Вывод git status в ветке mybranch:
+
+Текущая ветка: mybranch
+нечего коммитить, нет изменений в рабочем каталоге
+
+2. Вывод git log --oneline --graph в ветке mybranch:
+
+* 91275ff (HEAD -> mybranch) Создал файл file1.txt и файл maxim
+* 69775d7 Коммит последнего изменения
+* ef6e9ee Добавил новый комментарий и удалил старый
+* f562513 Создал файл sort.c
+* 0e214a3 Delete programming/laba8/task
+* 82877ae Update task8.py
+...
+  
+Вывод git log --oneline --graph в ветке main:
+*   13b696f (HEAD -> main, origin/main, origin/HEAD) Merge branch 'main' of https://github.com/Lidarny/study Смерджил коммиты
+|\  
+| * 6718fb2 Update README.md
+* | 0c83fa3 Изменил цифру в 14 строке
+|/  
+* 69775d7 Коммит последнего изменения
+* ef6e9ee Добавил новый комментарий и удалил старый
+* f562513 Создал файл sort.c
+...
+
+3. После создания файла file2.txt в ветке main в ветке mybranch отсутствует этот файл:
+
+(base) student@tsvs469e08-desktop:~/study/programming/lab9_git$ git switch mybranch 
+Переключились на ветку «mybranch»
+(base) student@tsvs469e08-desktop:~/study/programming/lab9_git$ ls
+file1.txt  maxim  README.md  sort.c
