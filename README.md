@@ -1,3 +1,3 @@
 # Первый курс
 # Изучение языка программирования C <br><br>
-![Манул](https://github.com/user-attachments/assets/18ec49cc-9b19-4649-a3a2-e9fb4b621415)
+![Манул](https://github.com/user-attachments/assets/f12baa19-e671-400e-901c-ae9e3f46af3d)
