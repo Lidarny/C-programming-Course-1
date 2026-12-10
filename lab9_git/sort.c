@@ -11,13 +11,14 @@ int compare_ints(const void *a, const void *b) {
 }
 //комментарий
 int main(void) {
-    int arr[] = {42, 7, 19, 3, 25};
-    size_t n = sizeof(arr) / sizeof(arr[0]);
+    int a[] = {2, 0};
 
-    qsort(arr, n, sizeof(int), compare_ints);
+    int arr[] = {42, 7, 19, 3, 25};
+    size_t n = sizeof(a) / sizeof(a[0]);
+    qsort(a, n, sizeof(int), compare_ints);
 
     for (size_t i = 0; i < n; i++) {
-        printf("%d ", arr[i]);
+        printf("%d ", a[i]);
     }
     return 0;
 }
